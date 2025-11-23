@@ -1,0 +1,60 @@
+.main{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    
+    
+}
+div{
+    border-radius: 10px;
+    text-align: center;
+}
+
+div{
+    height: 80px;
+    width: 100%;
+    background-color: aqua;
+}
+
+.header{
+    grid-column: span 3;
+}
+
+.footer{
+    grid-column: span 3;
+}
+
+.x{
+    grid-column: span 2;
+    height: 40px;
+    background-color: blue;
+}
+
+.c{
+    height: 40px;
+    background-color: blue;
+}
+@media screen and (max-width: 900px){
+    .main{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .x{
+        height: 80px;
+        grid-column: span 1;
+    }
+    .c{
+        height: 80px;
+    }
+}
+@media screen and (max-width: 600px){
+    .main{
+        grid-template-columns: 1fr;
+    }
+    .x{
+        height: 80px;
+    }
+    .c{
+        height: 80px;
+        grid-row: 3;
+    }
+}
